@@ -1,0 +1,24 @@
+Merge Sort Algorithm
+====================
+1- Read the array (x), start and end index of the portion that we need to sort
+2- Don't continue if end equal or greater than start
+3- Caculate the midpoint = (start + end) / 2
+4 - Divide the portion of the array into new two arrays
+5- call yourself twice, one for the left portion, the other for the right portion
+6- Merge the two portions (partitions)
+7- print x
+
+Formal shape of merge sort
+MERGE_SORT(A,P,r)
+if P < r
+q = (P + r) / 2
+MERGE_SORT(A, P, q)
+MERGE_SORT(A,q + 1, r)
+MERGEA(P, q, r)
+
+Merge Algorithm
+===============
+1- Read the array (x), start, midpoint and exnd index
+2- create two new arrays for each side
+3- compare all items in the arrays and sort it in the original arrays
+4- move remain items in each array to the original array as is
