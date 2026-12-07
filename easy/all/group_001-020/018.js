@@ -4,6 +4,7 @@
 let money = 1000;
 let people = 4;
 money *= people;
+money /= people;
 console.log(money);
 
 // Expected Result:
