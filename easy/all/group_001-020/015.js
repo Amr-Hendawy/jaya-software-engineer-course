@@ -4,6 +4,7 @@
 let score = 50;
 let bonus = 10;
 score -= bonus;
+score += bonus;
 console.log(score);
 
 // Expected Result:
