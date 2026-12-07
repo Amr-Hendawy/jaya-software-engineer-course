@@ -3,7 +3,7 @@
 
 let userName;
 console.log(userName);
-if (userName === undefined) {
+if (userName === null) {
   console.log("No Name");
 } else {
   console.log(userName);

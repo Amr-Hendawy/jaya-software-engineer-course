@@ -2,7 +2,7 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let names = ["Ali", "Ahmed", "Mona"];
-if (names.indexOf("Sara")!== -1) console.log("Found");
+if (names.indexOf("Sara")) console.log("Found");
 else console.log("Not Found");
 
 // Expected Result:

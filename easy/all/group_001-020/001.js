@@ -2,7 +2,6 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let price = "100";
-price = Number(price)
 let quantity = 3;
 let total = price * quantity;
 console.log(total);

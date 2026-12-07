@@ -2,7 +2,7 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let queue = ["Ali", "Ahmed"];
-queue.unshift("Sara");
+queue.push("Sara");
 console.log(queue);
 
 // Expected Result:

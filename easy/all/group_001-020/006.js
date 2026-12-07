@@ -3,10 +3,10 @@
 
 let total = 100;
 let quantity = 0;
-if (quantity === 0) {
-  console.log("Invalid Quantity");
+let result = total / quantity;
+if (result === 0) {
+  console.log("Free");
 } else {
-  let result = total / quantity;
   console.log("Price:", result);
 }
 

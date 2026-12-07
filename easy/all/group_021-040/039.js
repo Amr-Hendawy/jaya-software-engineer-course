@@ -3,7 +3,7 @@
 
 let first = [1, 2];
 let second = [3, 4];
-first = first.concat(second);
+first.concat(second);
 console.log(first);
 
 // Expected Result:

@@ -2,7 +2,7 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let numbers = [1, 2, 3, 4];
-let reversed = [...numbers].reverse();
+let reversed = numbers.reverse();
 console.log(numbers);
 console.log(reversed);
 
