@@ -8,7 +8,7 @@ if (result === 0) {
   console.log("Free");
 } else {
 //   console.log("Price:", result);
-// console.log ("Invalid Quantity")
+console.log ("Invalid Quantity")
 }
 
 // Expected Result:
