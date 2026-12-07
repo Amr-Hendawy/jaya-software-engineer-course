@@ -2,7 +2,7 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let value = "25px";
-let result = Number(value);
+let result = parseInt(value);
 console.log(result);
 
 // Expected Result:
