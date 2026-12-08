@@ -3,8 +3,10 @@
 
 let first = [1, 2];
 let second = [3, 4];
-first.concat(second);
-console.log(first);
+
+// console.log(first);
+console.log(first.concat(second));
+
 
 // Expected Result:
 // [ 1, 2, 3, 4 ]
