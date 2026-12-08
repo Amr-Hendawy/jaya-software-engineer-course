@@ -2,7 +2,7 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let message = "Java is great. Java is easy.";
-let result = message.replace("Java", "JavaScript");
+let result = message.replaceAll("Java", "JavaScript");
 console.log(result);
 
 // Expected Result:
