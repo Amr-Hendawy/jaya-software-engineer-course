@@ -466,4 +466,11 @@ hr.feature1
     margin: auto;
     row-gap: 50px;
   }
+  /* **************************** FEATURES */
+  .features-coloums {
+
+  grid-template-columns: repeat(1, 1fr);
+  
+
+}
 }
