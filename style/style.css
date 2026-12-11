@@ -178,7 +178,7 @@
 .title-section {
   margin: auto;
   text-align: center;
-  margin-top: 50px;
+  margin-top: 150px;
   margin-bottom: 50px;
   font-size: 30px;
 }
@@ -241,7 +241,7 @@
   position: relative;
 }
 
-.gallery-section::before {
+/* .gallery-section::before {
   content: "";
   position: absolute;
   right: 0;
@@ -252,7 +252,7 @@
     linear-gradient(110deg, transparent 25%, #590505 10%),
     linear-gradient(300deg, transparent 25%, #d6d6d6 25%);
   background-size: 30px 30px;
-}
+} */
 
 .gallery {
   width: 80%;
