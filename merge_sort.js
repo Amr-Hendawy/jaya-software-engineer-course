@@ -26,7 +26,7 @@ for ( i = 0 ; i < leftArray.length ; i++)
 result.push(leftArray[i]);
 
     }
-    else if  (leftArray[i] >rightArray[j])
+    else if  (leftArray[i] > rightArray[j])
     {
 result.push(rightArray[j]);
 
