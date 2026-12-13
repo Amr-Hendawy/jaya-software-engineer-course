@@ -5,6 +5,7 @@ let role = "admin";
 switch (role) {
   case "admin":
     console.log("Admin");
+       break;
   case "user":
     console.log("User");
     break;
