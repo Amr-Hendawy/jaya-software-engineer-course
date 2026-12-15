@@ -4,7 +4,8 @@
 let user = {
   profile: { address: { city: "Cairo" } }
 };
-console.log(user.profile.address);
+// console.log(user.profile.address);
+console.log(user.profile.address.city);
 
 // Expected Result:
 // Cairo
