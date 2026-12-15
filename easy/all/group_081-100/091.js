@@ -3,7 +3,8 @@
 
 let numbers = [1, 2, 3, 4];
 let result = numbers.map(number => {
-  number * 2;
+  // number * 2;
+   return (number * 2);
 });
 console.log(result);
 
