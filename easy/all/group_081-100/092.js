@@ -3,7 +3,7 @@
 
 let numbers = [0, 1, 2, 3, 4];
 let result = numbers.filter(number => {
-  return number;
+  return (number % 2 == 0);
 });
 console.log(result);
 
