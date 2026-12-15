@@ -11,6 +11,6 @@ let products = [
 let result = products.filter(product => product.details.price < 1000 && product.details.price > 300 )
 .map(product => product.name)
                   
-console.log("laptop " + result);
+console.log("laptop " + result); 
 // Expected Result:
 // Laptop and Monitor
