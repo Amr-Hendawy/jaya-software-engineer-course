@@ -3,7 +3,8 @@
 
 let numbers = [10, 50, 20, 80, 30];
 let result = numbers.filter((number, index) => {
-  return index > 20;
+  // return index > 20;
+    return number > 20;
 });
 console.log(result);
 
