@@ -5,8 +5,9 @@ let value = 10;
 if (true) {
   let value = 20;
   value += 5;
+    console.log(value);
 }
-console.log(value);
+// console.log(value);
 
 // Expected Result:
 // 25
