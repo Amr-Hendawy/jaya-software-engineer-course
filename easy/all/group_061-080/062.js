@@ -5,7 +5,8 @@ function introduce(name, age) {
   console.log("Name:", name);
   console.log("Age:", age);
 }
-introduce(25, "Ahmed");
+// introduce(25, "Ahmed");
+introduce( "Ahmed", 25);
 
 // Expected Result:
 // Name: Ahmed\nAge: 25
