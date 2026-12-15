@@ -3,7 +3,7 @@
 
 let i = 10;
 do {
-  break;
+  break; 
   console.log(i);
   i++;
 } while (i < 5);
