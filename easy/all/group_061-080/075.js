@@ -3,8 +3,9 @@
 
 if (true) {
   let age = 20;
+   console.log(age);
 }
-console.log(age);
+// console.log(age);
 
 // Expected Result:
 // 20
