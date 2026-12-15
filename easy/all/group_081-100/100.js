@@ -4,7 +4,8 @@
 let prices = [100, 200, 300, 400];
 let result = prices
   .map(price => price * 2)
-  .filter(price => price < 300);
+  // .filter(price => price < 300);
+.filter(price => price < 600 )
 console.log(result);
 
 // Expected Result:
