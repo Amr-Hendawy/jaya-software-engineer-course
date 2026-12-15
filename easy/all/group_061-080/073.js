@@ -3,8 +3,9 @@
 
 if (true) {
   let message = "Welcome";
+   console.log(message);
 }
-console.log(message);
+// console.log(message);
 
 // Expected Result:
 // Welcome
