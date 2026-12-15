@@ -6,7 +6,8 @@ let students = [
   { name: "Sara", grade: 80 },
   { name: "Mona", grade: 95 }
 ];
-let names = students.map(student => student.title);
+// let names = students.map(student => student.title);
+let names = students.map(student => student.name);
 console.log(names);
 
 // Expected Result:
