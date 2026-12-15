@@ -6,7 +6,8 @@ let employee = {
   job: { title: "Developer", salary: 10000 }
 };
 employee.salary = 15000;
-console.log(employee);
+// console.log(employee);
+console.log('job.salary becomes' +` ` +`${employee.salary}`);
 
 // Expected Result:
 // job.salary becomes 15000
