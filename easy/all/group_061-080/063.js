@@ -4,7 +4,8 @@
 function calculateArea(width, height) {
   return width * height;
 }
-console.log(calculateArea(10));
+// console.log(calculateArea(10));
+console.log(calculateArea(10 , 5));
 
 // Expected Result:
 // 50
