@@ -4,7 +4,8 @@
 const square = number => {
   number * number;
 };
-console.log(square(5));
+// console.log(square(5));
+ return ( number * number )
 
 // Expected Result:
 // 25
