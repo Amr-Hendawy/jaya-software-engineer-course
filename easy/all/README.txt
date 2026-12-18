@@ -26,3 +26,7 @@ group_181-200
 
 Run an individual file with:
 node 001.js
+
+
+
+rest of sums ==> 
