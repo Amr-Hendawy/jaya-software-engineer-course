@@ -3,7 +3,8 @@
 
 let price = "25";
 let quantity = 4;
-let total = price + quantity;
+// let total = price + quantity;
+let total = price * quantity;
 console.log(total);
 
 // Expected Result:
