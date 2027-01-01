@@ -3,7 +3,7 @@
 
 let base = 3;
 let exponent = 4;
-console.log(base * exponent);
-
+// console.log(base * exponent);
+console.log(base ** exponent);
 // Expected Result:
 // 81
