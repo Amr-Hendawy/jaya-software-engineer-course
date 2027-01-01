@@ -392,7 +392,11 @@ hr.feature1 {
 }
 
 /* ************************************************** testmonial */
-
+.testmonial-section
+{
+   background-color:#ececec;
+   padding: 30px 0px 50px 0px;
+}
 .testmonial
 {
   width: 80%;
@@ -400,13 +404,41 @@ hr.feature1 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   margin: auto;
  gap: 20px;
+   padding-top: 50px;
+    column-gap: 50px;
 }
 .testmonial-card
 {
  display: grid;
  gap: 10px;
+ position: relative;
+   padding: 20px;
+
+  background-color: white;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 7%);
+  border-radius: 6px;
+  position: relative;
+  
 }
 
+.testmonial-card img {
+  position: absolute;
+  right: -10px;
+  top: -50px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+border: 10px solid #ececec;
+ 
+}
+.stars .fa-solid {
+  color: #ffc107;
+}
+.testmonial-card p  , .testmonial-card span 
+{
+  color: #777777;
+  padding-bottom: 20px;
+}
 /* *************************************************************************** */
 /* mobile */
 @media (max-width: 700px) {
@@ -474,4 +506,14 @@ hr.feature1 {
   .features-coloums {
     grid-template-columns: repeat(1, 1fr);
   }
+  .testmonial
+{
+  width: 80%;
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  margin: auto;
+ gap: 20px;
+   padding-top: 50px;
+    column-gap: 50px;
+}
 }
